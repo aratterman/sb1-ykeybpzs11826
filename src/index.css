@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-main: #050816;
+  --bg-section: #070b1f;
+  --bg-card: rgba(15, 23, 42, 0.85);
+  --accent-1: #6366f1;
+  --accent-2: #22d3ee;
+  --accent-3: #f97316;
+  --text-main: #f9fafb;
+  --text-muted: #9ca3af;
+  --border-subtle: rgba(148, 163, 184, 0.2);
+  --radius-xl: 24px;
+  --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.65);
+  --max-width: 1120px;
+}
+
+html, body {
+  scroll-behavior: smooth;
+  background: radial-gradient(circle at top, #0b1120 0, #020617 50%, #020617 100%);
+  color: var(--text-main);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
